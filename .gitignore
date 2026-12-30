@@ -1,0 +1,27 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Video / Media / Render Scratch
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+work/
+renders/
+out/
+tmp/
+.cache/
+
+# Environment & secrets
+.env
+.env.local
